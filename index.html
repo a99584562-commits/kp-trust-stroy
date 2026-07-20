@@ -332,6 +332,9 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
     box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
     border-color:#DEDED6!important;break-inside:avoid;page-break-inside:avoid}
   .stage,.est-shell,.ctr,.scope,.acard,.tcard,.rep,.tlc,.rcard,.flow{background:#fff!important}
+  /* слишком высокие блоки — иначе оставляют пустую страницу перед собой */
+  .scope,.scope-core{break-inside:auto;page-break-inside:auto}
+  .sitem,.scope-note{break-inside:avoid;page-break-inside:avoid}
   .flow-track{overflow:visible!important;flex-wrap:wrap}
   .fstep{min-width:0;flex:1 1 18%}
   .display{font-size:34px!important}
@@ -340,7 +343,8 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
   h1,h2,h3{color:#111}
   .shead{margin-bottom:16px!important}
   section.pad, header.hero, section.cta{page-break-inside:auto}
-  #smeta,#scope{page-break-before:always}
+  #smeta{page-break-before:always}
+  #scope .shead{break-after:avoid;page-break-after:avoid}
   .foot{margin-top:20px;padding:20px 0 0;page-break-inside:avoid}
 }
 </style>
