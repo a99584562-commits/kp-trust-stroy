@@ -262,17 +262,6 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
   font-size:13.5px;color:var(--ink-2);display:flex;gap:11px;align-items:flex-start}
 .scope-note .b{flex:0 0 auto;width:20px;height:20px;border-radius:6px;background:rgba(231,199,120,.4);color:var(--brass-ink);display:grid;place-items:center;margin-top:1px}
 
-/* ============ TIMELINE ============ */
-.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.tlc{padding:20px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line);position:relative}
-.tlc .wk{font-family:'JetBrains Mono';font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:var(--lime-ink);
-  background:rgba(198,242,78,.25);padding:3px 9px;border-radius:999px;display:inline-block;margin-bottom:12px}
-.tlc h4{font-family:'Unbounded';font-size:14px;font-weight:600;margin-bottom:6px;letter-spacing:-.01em}
-.tlc p{font-size:12.5px;color:var(--ink-3);line-height:1.4}
-.tl-bar{height:5px;border-radius:999px;background:linear-gradient(90deg,var(--teal),var(--lime));margin:8px 0 22px;opacity:.85}
-@media(max-width:900px){.tl{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.tl{grid-template-columns:1fr}}
-
 /* ============ TERMS ============ */
 .terms{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .tcard{padding:26px 26px;border-radius:22px;background:var(--glass);border:1px solid var(--line)}
@@ -301,9 +290,7 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
 .btn.primary{background:var(--ink);color:var(--paper)}
 .btn.primary .ic{background:var(--lime);color:var(--lime-ink)}
 .btn.primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(22,40,28,.22)}
-.btn.primary:hover .ic{transform:translate(3px,-1px)}
-.btn.ghost{background:var(--glass);border:1px solid var(--line);color:var(--ink);padding:14px 24px}
-.btn.ghost:hover{transform:translateY(-2px);background:var(--white)}
+.btn.primary:hover .ic{transform:translateY(2px)}
 .btn:active{transform:scale(.98)}
 
 /* ============ FOOTER ============ */
@@ -328,10 +315,10 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
   .reveal{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
   .pad,.hero,.cta{padding-top:16px!important;padding-bottom:16px!important;margin-top:0!important}
   .wrap{max-width:none;padding:0 2mm}
-  .stage,.est-shell,.cta-shell,.scope,.rcard,.tcard,.tlc,.ctr,.acard,.rep,.flow,.chip{
+  .stage,.est-shell,.cta-shell,.scope,.rcard,.tcard,.ctr,.acard,.rep,.flow,.chip{
     box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
     border-color:#DEDED6!important;break-inside:avoid;page-break-inside:avoid}
-  .stage,.est-shell,.ctr,.scope,.acard,.tcard,.rep,.tlc,.rcard,.flow{background:#fff!important}
+  .stage,.est-shell,.ctr,.scope,.acard,.tcard,.rep,.rcard,.flow{background:#fff!important}
   /* слишком высокие блоки — иначе оставляют пустую страницу перед собой */
   .scope,.scope-core{break-inside:auto;page-break-inside:auto}
   .sitem,.scope-note{break-inside:avoid;page-break-inside:avoid}
@@ -790,25 +777,6 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
   </div>
 </section>
 
-<!-- TIMELINE -->
-<section class="pad" style="padding-top:0">
-  <div class="wrap">
-    <div class="shead reveal">
-      <span class="eyebrow"><span class="spark"></span>Сроки · 4–6 недель</span>
-      <h2 class="h2" style="margin-top:20px">Как пойдёт работа</h2>
-      <p>Внедряем поэтапно: сначала запускаем контур развития, затем подбор и трудоустройство. Так команда осваивает систему постепенно, а работа не останавливается.</p>
-    </div>
-    <div class="tl-bar reveal"></div>
-    <div class="tl">
-      <div class="tlc reveal"><span class="wk">Неделя 1</span><h4>Уточнение</h4><p>Разбираем ТЗ, фиксируем стадии, поля и ответственных по каждой воронке.</p></div>
-      <div class="tlc reveal"><span class="wk">Неделя 1–2</span><h4>Контур развития</h4><p>4 воронки, поля, бизнес-процессы, обязательные поля на стадиях.</p></div>
-      <div class="tlc reveal"><span class="wk">Неделя 3–4</span><h4>Контур подбора</h4><p>5 воронок, синхронизация с кандидатом, автозадачи и уведомления.</p></div>
-      <div class="tlc reveal"><span class="wk">Неделя 4–5</span><h4>Отчётность</h4><p>Настройка пяти базовых отчётов, проверка корректности данных.</p></div>
-      <div class="tlc reveal"><span class="wk">Неделя 5–6</span><h4>Тест и обучение</h4><p>Тестирование на реальных кейсах, вебинары с записью, запуск.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- TERMS -->
 <section class="pad" style="padding-top:0">
   <div class="wrap">
@@ -829,7 +797,7 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
       <div class="tcard reveal">
         <h3><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4 21a8 8 0 0 1 16 0"/></svg></span>Что нужно от вас</h3>
         <ul class="tlist">
-          <li><span class="b"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Доступ администратора к порталу Битрикс24</li>
+          <li><span class="b"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Доступ специалиста по внедрению к порталу Битрикс24</li>
           <li><span class="b"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Список сотрудников, ролей и ответственных по этапам</li>
           <li><span class="b"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Ответственный со стороны компании для согласований</li>
           <li><span class="b"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Участие сотрудников в тестировании и обучении</li>
@@ -847,10 +815,9 @@ mark{background:linear-gradient(180deg,transparent 58%,rgba(198,242,78,.55) 0);c
         <h2 class="h2">Готовы навести порядок<br>в подборе и продажах?</h2>
         <p>Первый шаг — короткий созвон: уточняем стадии воронок и ответственных, фиксируем сроки и стартуем.</p>
         <div class="btns">
-          <a class="btn primary" href="tel:+79991891586">Обсудить проект
-            <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </a>
-          <button class="btn ghost" type="button" onclick="window.print()">Скачать КП в PDF</button>
+          <button class="btn primary" type="button" onclick="window.print()">Скачать КП в PDF
+            <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></svg></span>
+          </button>
         </div>
       </div>
     </div>
